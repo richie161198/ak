@@ -1,5 +1,5 @@
 .testimonials {
-  padding: 4.5rem 0;
+  padding: 5rem 0;
 }
 
 .testimonials__track {
@@ -15,18 +15,34 @@
   scroll-snap-align: start;
   background: var(--td-common-white);
   border-radius: var(--radius);
-  padding: 1.5rem;
-  border: 1px solid rgba(32, 40, 45, 0.08);
+  padding: 1.75rem 1.5rem 1.5rem;
+  border: 1px solid rgba(32, 40, 45, 0.07);
   box-shadow: var(--shadow-sm);
   display: flex;
   flex-direction: column;
-  gap: 1.25rem;
+  gap: 1rem;
   min-height: 100%;
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.testimonial-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.testimonial-card__open-quote {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 3.5rem;
+  line-height: 0.8;
+  color: var(--brand-accent);
+  opacity: 0.55;
+  user-select: none;
+  margin-bottom: -0.25rem;
 }
 
 .testimonial-card__quote {
   font-size: var(--text-sm);
-  line-height: 1.65;
+  line-height: 1.7;
   color: var(--td-grey-2);
   flex: 1;
 }
@@ -36,14 +52,16 @@
   align-items: center;
   gap: 0.75rem;
   font-style: normal;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(32, 40, 45, 0.07);
 }
 
 .testimonial-card__avatar {
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  background: var(--td-grey-1);
-  color: var(--brand-accent-hover);
+  background: var(--hero-bg);
+  color: var(--brand-accent);
   font-family: var(--font-heading);
   font-weight: var(--fw-semibold);
   font-size: 0.875rem;
@@ -51,6 +69,7 @@
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
+  box-shadow: 0 0 0 3px var(--brand-accent-soft);
 }
 
 .testimonial-card__name {
@@ -60,6 +79,7 @@
   font-weight: var(--fw-semibold);
   color: var(--td-theme-primary);
   font-style: normal;
+  letter-spacing: -0.01em;
 }
 
 .testimonial-card__role {

@@ -18,9 +18,9 @@ export function FaqTwo() {
     >
       <div className="container">
         <header className="section-header">
-          <span className="eyebrow">Impressions</span>
-          <h2 className="section-title">Fun fact about company</h2>
-          <p>Quick insights into how we think, operate, and support investors.</p>
+          <span className="eyebrow">Got questions?</span>
+          <h2 className="section-title">Frequently Asked Questions</h2>
+          <p>Everything you need to know about investing with Aktineu.</p>
         </header>
 
         <div className="faq__list">
@@ -39,9 +39,8 @@ export function FaqTwo() {
                   aria-expanded={isOpen}
                 >
                   {item.question}
-                  <span className="faq__arrow" aria-hidden="true">
-                    <i className="fa-solid fa-arrow-up-long faq__arrow-up" />
-                    <i className="fa-solid fa-arrow-down-long faq__arrow-down" />
+                  <span className="faq__chevron" aria-hidden="true">
+                    <i className="fa-solid fa-chevron-down" />
                   </span>
                 </button>
 

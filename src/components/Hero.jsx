@@ -24,6 +24,7 @@ export default function Hero() {
       <div className="hero__dark">
         <div className="hero__glow hero__glow--1" aria-hidden="true" />
         <div className="hero__glow hero__glow--2" aria-hidden="true" />
+        <div className="hero__glow hero__glow--3" aria-hidden="true" />
 
         <div className="container hero__grid">
           <div className="hero__content">

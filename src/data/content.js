@@ -1,9 +1,11 @@
 export const LOGIN_URL = "https://aktineu.investwell.app/app/#/login";
 
 export const navLinks = [
-  { label: "Plan your goals", href: "#goals" },
+
   { label: "Our products", href: "#products" },
-  { label: "About us", href: "#about" },
+  { label: "Plan your goals", href: "#goals" },
+  { label: "About us", href: "/about" },
+  { label: "Blog", href: "/blog" },
   { label: "FAQ", href: "#faq" },
 ];
 
@@ -16,8 +18,8 @@ export const heroGoals = [
 ];
 
 export const stats = [
-  { value: "60+", label: "Crore funds managing", highlight: true },
-  { value: "200+", label: "Clients handled" },
+  { value: "₹100 Cr+", label: "Assets under management", highlight: true },
+  { value: "300+", label: "Clients trusted" },
   { value: "400+", label: "Schemes reviewed" },
 ];
 
@@ -106,40 +108,39 @@ export const products = [
     icon: "fa-chart-pie",
     name: "Mutual Funds",
     description:
-      "Expert-managed portfolios, built for every goal and risk appetite.",
+      "We help investors identify and invest in suitable mutual fund schemes based on their financial goals, investment horizon and risk appetite.",
     badge: "Most popular",
+  },
+  {
+    abbr: "GIFT",
+    icon: "fa-earth-americas",
+    name: "GIFT City Funds",
+    description:
+      "Access global investment opportunities through funds available in GIFT City, India's International Financial Services Centre (IFSC).",
+    badge: "Global access",
   },
   {
     abbr: "PMS",
     icon: "fa-briefcase",
-    name: "Portfolio Management",
-    description: "Professionally managed bespoke portfolios for serious wealth.",
+    name: "Portfolio Management Services",
+    description:
+      "Professionally managed portfolios with direct ownership of underlying securities, evaluated on investment philosophy and risk management.",
     badge: "Expert managed",
   },
   {
     abbr: "AIF",
     icon: "fa-gem",
-    name: "Alternative Investments",
-    description: "Advanced strategies beyond traditional fund offerings.",
+    name: "Alternative Investment Funds",
+    description:
+      "Access specialised investment strategies and alternative asset classes beyond traditional mutual funds.",
     badge: "Advanced",
   },
   {
-    abbr: "FD",
+    abbr: "FI",
     icon: "fa-shield-halved",
-    name: "Fixed Income",
-    description: "Predictable cash flows and risk mitigation.",
-  },
-  {
-    abbr: "SIF",
-    icon: "fa-cubes",
-    name: "Structured Funds",
-    description: "Tailored solutions for complex wealth needs.",
-  },
-  {
-    abbr: "Gift City",
-    icon: "fa-earth-americas",
-    name: "Gift City",
-    description: "Global investment access through IFSC routes.",
+    name: "Fixed Income Instruments",
+    description:
+      "Explore corporate bonds, government securities and debt products focused on credit quality, yield and capital preservation.",
   },
 ];
 
@@ -172,30 +173,42 @@ export const testimonials = [
 
 export const funFacts = [
   {
-    question: 'How often do we emphasize "Long-Term"?',
+    question: "Whom does Aktineu cater to?",
     answer:
-      "Quite often—over 50 times a day. That's how committed we are to disciplined, long-term wealth creation.",
+      "Aktineu caters to individuals, families, business owners, entrepreneurs, CXOs, senior management professionals and high-net-worth individuals looking for a structured approach to managing their wealth. Our approach is suitable for both experienced investors and those seeking professional guidance to structure their investments.",
   },
   {
-    question: "Which client is the farthest from our office?",
+    question: "How is a portfolio built at Aktineu?",
     answer:
-      "We proudly serve clients across the globe, with our farthest based in the Netherlands—6,963 km away by air.",
+      "Portfolio construction begins with understanding the investor, not recommending a product. We follow a structured five-step approach: Understanding the Investor → Asset Allocation → Research and Selection → Portfolio Construction → Monitoring and Review.",
   },
   {
-    question: "What's the most common goal clients invest toward?",
+    question: "Does Aktineu only offer mutual funds?",
     answer:
-      "Early Retirement tops the list. Many of our clients follow the FIRE movement—Financially Independent, Retire Early.",
+      "No. Aktineu offers a wider range of investment solutions including Mutual Funds, GIFT City Funds, PMS, AIFs and Fixed Income Instruments. This allows us to evaluate different investment avenues depending on the investor's requirements, eligibility and risk profile.",
   },
+  {
+    question: "Do I need a large investment amount to work with Aktineu?",
+    answer:
+      "Not necessarily. The suitable investment amount depends on the investment product, applicable minimum investment requirements and the investor's financial objectives. We assess each investor's requirements before suggesting suitable investment avenues.",
+  },
+  {
+    question: "Does Aktineu guarantee returns?",
+    answer:
+      "No. All market-linked investments carry varying degrees of risk, and returns are not guaranteed. Our focus is on research-backed investment selection, appropriate diversification, risk management and disciplined portfolio construction.",
+  },
+];
 
-  // {
-  //   question: "How do we guarantee clarity in every client conversation?",
-  //   answer:
-  //     "We close every interaction by summarizing key takeaways, inviting questions, and encouraging feedback—ensuring complete understanding and confidence.",
-  // },
+export const founders = [
   {
-    question: "How many mutual fund schemes have we reviewed?",
-    answer:
-      "In just the last two years, we've analyzed over 400+ mutual fund schemes to ensure the best-fit portfolios for our clients.",
+    name: "Shandhanu K",
+    role: "Founder",
+    bio: "Shandhanu K founded Aktineu with a vision to bring greater structure, research and discipline to investment management. With an engineering background and a strong interest in capital markets, he developed expertise in investment research, mutual fund selection and portfolio management. He drives Aktineu's investment philosophy, research orientation and long-term business vision.",
+  },
+  {
+    name: "Yuvaraj Viswanathan",
+    role: "Managing Partner",
+    bio: "Yuvaraj Viswanathan focuses on helping individuals, families and business owners build structured, goal-oriented investment portfolios. With a strong emphasis on client relationships, portfolio construction and investment discipline, he works towards simplifying investment decisions and helping clients navigate different market cycles.",
   },
 ];
 
@@ -206,18 +219,28 @@ export const footerLinks = [
 
 export const faqs = [
   {
-    question: "What's the difference between SIP and lump sum investment?",
+    question: "How is Aktineu different from a traditional investment distributor?",
     answer:
-      "SIP means you invest a small amount regularly, while a lump sum means you invest a big amount all at once.",
+      "At Aktineu, investment decisions begin with research and portfolio strategy, not a product recommendation. Our approach focuses on understanding the investor's financial objectives, evaluating suitable investment opportunities and building a portfolio aligned with their requirements — not recommending individual products in isolation.",
   },
   {
-    question: "Can I pause or stop my SIP anytime?",
+    question: "Can Aktineu help investors with multiple investment products under one roof?",
     answer:
-      "Yes, you can pause or stop your SIP whenever you want. There are no penalties, and your money stays invested.",
+      "Yes. Aktineu provides access to Mutual Funds, GIFT City Funds, PMS, AIFs and Fixed Income Instruments. Instead of approaching each investment independently, we evaluate how different products can complement one another within the investor's overall portfolio — bringing structure, diversification and clarity to investment decisions.",
   },
   {
-    question: "How often should I review my mutual fund portfolio?",
+    question: "How does Aktineu approach investment research?",
     answer:
-      "Once every 6 months or at least once a year is good enough. Focus on whether the fund still fits your goal.",
+      "Every investment recommendation at Aktineu is evaluated through a structured process that considers asset allocation, risk, valuation, investment strategy and suitability. This ensures recommendations are grounded in rigorous analysis rather than short-term market trends.",
+  },
+  {
+    question: "Does Aktineu offer personalised portfolio management?",
+    answer:
+      "Yes. Every portfolio at Aktineu is built around the individual investor's financial objectives, risk profile and investment horizon. We do not follow a one-size-fits-all approach. Our range of offerings allows us to tailor solutions that genuinely align with each investor's unique requirements.",
+  },
+  {
+    question: "How does Aktineu support investors through different market cycles?",
+    answer:
+      "We guide clients through periodic portfolio reviews and rebalancing to keep their investments aligned with their goals regardless of market conditions. Our disciplined process helps investors stay focused on long-term wealth creation rather than reacting to short-term market volatility.",
   },
 ];

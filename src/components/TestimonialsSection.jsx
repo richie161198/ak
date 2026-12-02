@@ -23,7 +23,8 @@ export default function TestimonialsSection() {
         <div className="testimonials__track">
           {testimonials.map((item) => (
             <article key={item.name} className="testimonial-card">
-              <p className="testimonial-card__quote">&ldquo;{item.quote}&rdquo;</p>
+              <div className="testimonial-card__open-quote" aria-hidden="true">&ldquo;</div>
+              <p className="testimonial-card__quote">{item.quote}</p>
               <footer className="testimonial-card__footer">
                 <span className="testimonial-card__avatar" aria-hidden="true">
                   {initials(item.name)}

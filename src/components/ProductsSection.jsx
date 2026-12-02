@@ -16,9 +16,7 @@ function ProductCard({ product }) {
       </div>
       <h3 className="product-card__title">
         {product.name}
-        <span className="product-card__arrow" aria-hidden="true">
-          
-        </span>
+        <span className="product-card__arrow" aria-hidden="true">↗</span>
       </h3>
       <p className="product-card__desc">{product.description}</p>
     </article>
@@ -29,8 +27,10 @@ export default function ProductsSection() {
   return (
     <section className="products" id="products">
       <div className="container products__inner">
-        <header className="products__header">
-          <h2 className="products__heading">Investment options for you</h2>
+        <header className="section-header products__header">
+          <span className="eyebrow">What we offer</span>
+          <h2 className="section-title">Investment solutions built for every goal</h2>
+          <p>From mutual funds to alternative investments — we match the right product to your strategy.</p>
         </header>
 
         <div className="products__grid">

@@ -1,0 +1,362 @@
+/* ── Page layout ── */
+.about-page {
+  padding-top: 0;
+}
+
+/* ── Hero ── */
+.about-hero {
+  position: relative;
+  background: var(--hero-bg);
+  padding: calc(var(--navbar-height) + var(--section-padding-y) * 2.5) 0 calc(var(--section-padding-y) * 2);
+  overflow: hidden;
+}
+
+.about-hero__bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 60% at 80% 20%, rgba(11, 234, 162, 0.12) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 50% at 10% 80%, rgba(11, 234, 162, 0.07) 0%, transparent 65%);
+  pointer-events: none;
+}
+
+.about-hero__inner {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+}
+
+.about-hero__inner .eyebrow {
+  color: var(--brand-accent);
+  margin-bottom: 1.25rem;
+}
+
+.about-hero__title {
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 4.5vw, 3.5rem);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-heading);
+  color: var(--td-common-white);
+  margin-bottom: 1.5rem;
+}
+
+.about-hero__accent {
+  color: var(--brand-accent);
+}
+
+.about-hero__lead {
+  font-size: clamp(1rem, 1.8vw, 1.2rem);
+  color: rgba(255, 255, 255, 0.72);
+  line-height: var(--lh-lead);
+  max-width: 600px;
+}
+
+/* ── Philosophy ── */
+.about-philosophy {
+  padding: calc(var(--section-padding-y) * 1.5) 0;
+}
+
+.about-philosophy__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+.about-philosophy__text .eyebrow {
+  margin-bottom: 1rem;
+}
+
+.about-philosophy__text .section-title {
+  margin-bottom: 1.5rem;
+}
+
+.about-philosophy__text p {
+  color: var(--td-grey-2);
+  line-height: var(--lh-body);
+  margin-bottom: 1rem;
+}
+
+.about-philosophy__text p:last-child {
+  margin-bottom: 0;
+}
+
+.about-philosophy__pillars {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border-left: 2px solid var(--td-common-line);
+  margin-top: 0.5rem;
+}
+
+.about-pillar {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1.25rem 1.5rem;
+  position: relative;
+  transition: background 0.2s ease;
+}
+
+.about-pillar:hover {
+  background: var(--surface-muted);
+}
+
+.about-pillar::before {
+  content: "";
+  position: absolute;
+  left: -2px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--accent-gradient);
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.about-pillar:hover::before {
+  opacity: 1;
+}
+
+.about-pillar__step {
+  font-family: var(--font-heading);
+  font-size: 0.75rem;
+  font-weight: var(--fw-semibold);
+  color: var(--brand-accent);
+  letter-spacing: 0.08em;
+  min-width: 2rem;
+}
+
+.about-pillar__title {
+  font-size: var(--text-sm);
+  font-weight: var(--fw-semibold);
+  color: var(--td-theme-primary);
+}
+
+/* ── Stats ── */
+.about-stats {
+  background: var(--hero-bg);
+  padding: calc(var(--section-padding-y) * 1.25) 0;
+}
+
+.about-stats__inner {
+  display: flex;
+  justify-content: center;
+  gap: 0;
+  flex-wrap: wrap;
+}
+
+.about-stat {
+  flex: 1;
+  min-width: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 2rem 2.5rem;
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+  text-align: center;
+}
+
+.about-stat:last-child {
+  border-right: none;
+}
+
+.about-stat__value {
+  font-family: var(--font-heading);
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-weight: var(--fw-semibold);
+  color: var(--td-common-white);
+  line-height: 1.1;
+}
+
+.about-stat--highlight .about-stat__value {
+  color: var(--brand-accent);
+}
+
+.about-stat__label {
+  font-size: var(--text-xs);
+  color: rgba(255, 255, 255, 0.55);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-weight: var(--fw-medium);
+}
+
+/* ── Founders ── */
+.about-founders {
+  padding: calc(var(--section-padding-y) * 1.5) 0;
+}
+
+.about-founders__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.about-founder-card {
+  overflow: hidden;
+  position: relative;
+  padding: 2.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  box-shadow: var(--shadow-md);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.about-founder-card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-2px);
+}
+
+.about-founder-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--accent-gradient);
+}
+
+.about-founder-card__top {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.about-founder-card__avatar {
+  flex-shrink: 0;
+  width: 5rem;
+  height: 5rem;
+  border-radius: 50%;
+  background: var(--hero-bg);
+  color: var(--brand-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-heading);
+  font-weight: var(--fw-semibold);
+  font-size: 1.375rem;
+  letter-spacing: 0.03em;
+  box-shadow: 0 0 0 4px var(--brand-accent-soft);
+}
+
+.about-founder-card__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.about-founder-card__name {
+  font-size: 1.25rem;
+  font-weight: var(--fw-semibold);
+  color: var(--td-theme-primary);
+  line-height: var(--lh-heading);
+  margin: 0;
+}
+
+.about-founder-card__role {
+  display: inline-flex;
+  align-items: center;
+  font-size: var(--text-xs);
+  font-weight: var(--fw-semibold);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--brand-accent-hover);
+  background: var(--brand-accent-soft);
+  padding: 0.3rem 0.875rem;
+  border-radius: 999px;
+  width: fit-content;
+}
+
+.about-founder-card__bio {
+  font-size: var(--text-sm);
+  color: var(--td-grey-2);
+  line-height: var(--lh-body);
+}
+
+/* ── Mission ── */
+.about-mission {
+  background: var(--surface-muted);
+  padding: calc(var(--section-padding-y) * 1.5) 0;
+}
+
+.about-mission__inner {
+  display: flex;
+  justify-content: center;
+}
+
+.about-mission__card {
+  max-width: 760px;
+  text-align: center;
+  padding: 3rem;
+  background: var(--td-common-white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
+  position: relative;
+  overflow: hidden;
+}
+
+.about-mission__card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--accent-gradient);
+}
+
+.about-mission__card .eyebrow {
+  margin-bottom: 1.5rem;
+}
+
+.about-mission__quote {
+  font-family: var(--font-heading);
+  font-size: clamp(1.1rem, 2vw, 1.5rem);
+  font-weight: var(--fw-semibold);
+  color: var(--td-theme-primary);
+  line-height: var(--lh-heading);
+  margin-bottom: 1.5rem;
+  font-style: normal;
+}
+
+.about-mission__sub {
+  font-size: var(--text-sm);
+  color: var(--td-grey-2);
+  line-height: var(--lh-body);
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .about-philosophy__inner {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-founders__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-founder-card {
+    padding: 1.75rem;
+  }
+
+  .about-stat {
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 1.5rem 2rem;
+  }
+
+  .about-stat:last-child {
+    border-bottom: none;
+  }
+
+  .about-mission__card {
+    padding: 2rem 1.5rem;
+  }
+}

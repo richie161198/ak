@@ -13,17 +13,16 @@ export function MapOne() {
 
           <div className="map-section__content">
             <div className="map-section__copy">
-              <p className="map-section__count" aria-label="250 plus clients">
-                250+
+              <p className="map-section__count" aria-label="100 plus clients">
+                100+
               </p>
               <p className="map-section__text">
-                Our focus is on delivering long-term financial value to our clients
-                through compliant and goal-driven investment strategies. We design
-                sustainable wealth-building solutions aligned with your life goals
-                and market realities. From strategic planning to portfolio
-                execution, we&apos;re here to ensure your financial journey
-                succeeds. Backed by decades of expertise in disciplined investing,
-                we think, plan, and invest with your future in mind.
+                Trusted by clients across India and globally, Aktineu delivers
+                research-driven, goal-aligned investment strategies built around
+                each investor's financial objectives. With over ₹75 crore in
+                assets under management, we bring structure, diversification and
+                disciplined thinking to every portfolio — helping clients build
+                lasting wealth through every market cycle.
               </p>
             </div>
 

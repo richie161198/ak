@@ -10,27 +10,58 @@
   overflow: hidden;
 }
 
+/* Dot grid texture */
+.hero__dark::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 28px 28px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Soft bottom fade */
+.hero__dark::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 80px;
+  background: linear-gradient(to bottom, transparent, rgba(6, 13, 24, 0.5));
+  pointer-events: none;
+}
+
 .hero__glow {
   position: absolute;
   border-radius: 50%;
-  filter: blur(80px);
+  filter: blur(90px);
   pointer-events: none;
 }
 
 .hero__glow--1 {
-  width: 420px;
-  height: 420px;
-  top: -80px;
-  right: 10%;
-  background: rgba(11, 234, 162, 0.28);
+  width: 520px;
+  height: 520px;
+  top: -120px;
+  right: 6%;
+  background: rgba(11, 234, 162, 0.2);
 }
 
 .hero__glow--2 {
-  width: 360px;
-  height: 360px;
-  bottom: -120px;
+  width: 400px;
+  height: 400px;
+  bottom: -80px;
   left: -60px;
-  background: rgba(72, 187, 120, 0.22);
+  background: rgba(72, 187, 120, 0.18);
+}
+
+.hero__glow--3 {
+  width: 280px;
+  height: 280px;
+  top: 45%;
+  left: 42%;
+  background: rgba(11, 234, 162, 0.07);
 }
 
 .hero__grid {
@@ -46,8 +77,9 @@
   font-size: clamp(2rem, 4.5vw, 3.25rem);
   font-weight: var(--fw-medium);
   line-height: 1.15;
-  color: rgba(255, 255, 255, 0.55);
+  color: rgba(255, 255, 255, 0.5);
   margin-bottom: 0.35rem;
+  letter-spacing: -0.02em;
 }
 
 .hero__title {
@@ -56,14 +88,14 @@
   font-weight: var(--fw-medium);
   line-height: 1.15;
   color: rgba(255, 255, 255, 0.92);
-  letter-spacing: -0.02em;
+  letter-spacing: -0.025em;
 }
 
 .hero__goal {
   display: inline-block;
   color: var(--brand-accent);
   opacity: 0;
-  transform: translateY(8px);
+  transform: translateY(10px);
   transition: opacity 0.35s ease, transform 0.35s ease;
 }
 
@@ -78,13 +110,25 @@
   border-radius: 24px;
   padding: 2rem 2rem 1.75rem;
   box-shadow: var(--shadow-lg);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Accent top bar on journey card */
+.hero__journey::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: var(--accent-gradient);
 }
 
 .hero__journey-title {
-  font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+  font-size: clamp(1.25rem, 2.5vw, 1.625rem);
   font-weight: var(--fw-medium);
   line-height: 1.25;
   color: var(--td-theme-primary);
+  letter-spacing: -0.02em;
   margin-bottom: 1.25rem;
 }
 
@@ -93,6 +137,8 @@
   flex-direction: column;
   gap: 0.25rem;
   margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(32, 40, 45, 0.07);
 }
 
 .hero__journey-stat-value {
@@ -101,6 +147,7 @@
   font-weight: var(--fw-semibold);
   line-height: 1.1;
   color: var(--td-theme-primary);
+  letter-spacing: -0.03em;
 }
 
 .hero__journey-stat-label {
@@ -132,6 +179,7 @@
   font-size: 1.25rem;
   font-weight: var(--fw-semibold);
   color: var(--td-theme-primary);
+  letter-spacing: -0.02em;
 }
 
 .hero__mini-stat-label {

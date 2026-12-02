@@ -1,4 +1,5 @@
-import LOGO_WHITE from "../assets/img/logo/logo-white3.png";
+// import LOGO_WHITE from "../assets/img/logo/logo-white3.png";
+import LOGO_WHITE from "../assets/img/logo/logo-2.png";
 import "./FooterThree.css";
 
 export function FooterThree() {
@@ -9,6 +10,7 @@ export function FooterThree() {
           <div className="footer-top-grid">
             <div className="td-footer-3-logo">
               <img src={LOGO_WHITE} alt="Aktineu LLP" />
+              <span className="td-footer-3-logo-name">Aktineu</span>
             </div>
             <div className="td-footer-3-top-content">
               <p>

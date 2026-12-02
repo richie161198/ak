@@ -1,8 +1,4 @@
 import { useRef, useState } from "react";
-import userIcon from "../assets/img/contact/user.png";
-import envelopeIcon from "../assets/img/contact/envelope-open.png";
-import phoneIcon from "../assets/img/contact/phone.png";
-import penIcon from "../assets/img/contact/pen.png";
 import { ContactMap } from "./map";
 import "./Contact.css";
 
@@ -85,8 +81,8 @@ export function ContactUs() {
               <span className="eyebrow">Get in touch</span>
               <h2 className="contact__title">Schedule a call</h2>
               <p>
-                If your portfolio feels scattered, or you're unsure where to
-                begin, let's sit together. One meaningful conversation can shift
+                If your portfolio feels scattered, or you&apos;re unsure where to
+                begin, let&apos;s sit together. One meaningful conversation can shift
                 the way you look at your money — forever.
               </p>
             </header>
@@ -102,6 +98,7 @@ export function ContactUs() {
             <form ref={form} onSubmit={sendEmail} className="contact__form">
               <div className="contact__fields">
                 <div className="contact__field">
+                  <i className="fa-regular fa-user contact__field-icon" aria-hidden="true" />
                   <input
                     type="text"
                     name="name"
@@ -110,13 +107,13 @@ export function ContactUs() {
                     onChange={handleChange}
                     disabled={loading}
                   />
-                  <img src={userIcon} alt="" />
                   {errors.name && (
                     <small className="contact__error">{errors.name}</small>
                   )}
                 </div>
 
                 <div className="contact__field">
+                  <i className="fa-regular fa-envelope contact__field-icon" aria-hidden="true" />
                   <input
                     type="email"
                     name="email"
@@ -125,13 +122,13 @@ export function ContactUs() {
                     onChange={handleChange}
                     disabled={loading}
                   />
-                  <img src={envelopeIcon} alt="" />
                   {errors.email && (
                     <small className="contact__error">{errors.email}</small>
                   )}
                 </div>
 
                 <div className="contact__field">
+                  <i className="fa-solid fa-phone contact__field-icon" aria-hidden="true" />
                   <input
                     type="tel"
                     name="phone"
@@ -140,13 +137,13 @@ export function ContactUs() {
                     onChange={handleChange}
                     disabled={loading}
                   />
-                  <img src={phoneIcon} alt="" />
                   {errors.phone && (
                     <small className="contact__error">{errors.phone}</small>
                   )}
                 </div>
 
                 <div className="contact__field contact__field--full">
+                  <i className="fa-regular fa-pen-to-square contact__field-icon contact__field-icon--top" aria-hidden="true" />
                   <textarea
                     name="message"
                     placeholder="Message"
@@ -155,7 +152,6 @@ export function ContactUs() {
                     disabled={loading}
                     rows={4}
                   />
-                  <img className="contact__pen-icon" src={penIcon} alt="" />
                   {errors.message && (
                     <small className="contact__error">{errors.message}</small>
                   )}
@@ -167,7 +163,6 @@ export function ContactUs() {
                 className="contact__submit"
                 disabled={loading}
               >
-                <span className="contact__submit-dot" />
                 {loading ? "Sending..." : "Send Message"}
               </button>
             </form>

@@ -7,15 +7,11 @@ export default function KnowSection() {
       <div className="container">
         <header className="section-header">
           <span className="eyebrow">Expert guidance</span>
-          <h1 className="section-title know__title">
+          <h2 className="section-title know__title">
             Choosing investments is easy —
             <br />
             choosing the right ones isn&apos;t
-          </h1>
-          {/* <p>
-            That&apos;s where disciplined advice makes the difference. The right
-            partner helps you invest with clarity and stay focused on your goals.
-          </p> */}
+          </h2>
         </header>
 
         <div className="know__grid">
@@ -27,20 +23,27 @@ export default function KnowSection() {
                 open={index === 0}
               >
                 <summary className="know__question">
-                  Why should an investor choose Aktineu?
-                  <span className="know__tag">{item.title}</span>
+                  <span className="know__num">0{index + 1}</span>
+                  <span className="know__q-title">{item.title}</span>
+                  <i className="fa-solid fa-chevron-down know__chevron" aria-hidden="true" />
                 </summary>
                 <p className="know__answer">{item.description}</p>
               </details>
             ))}
           </div>
 
-          <div className="know__comparison card card-muted ">
+          <div className="know__comparison card">
             <div className="know__compare-side">
-              <h3>{comparison.left.title}</h3>
+              <div className="know__compare-header">
+                <span className="know__compare-badge know__compare-badge--dim">Traditional</span>
+                <h3>{comparison.left.title}</h3>
+              </div>
               <ul>
                 {comparison.left.points.map((point) => (
-                  <li key={point}>{point}</li>
+                  <li key={point}>
+                    <span className="know__check know__check--no" aria-hidden="true">✗</span>
+                    {point}
+                  </li>
                 ))}
               </ul>
             </div>
@@ -50,10 +53,16 @@ export default function KnowSection() {
             </div>
 
             <div className="know__compare-side know__compare-side--highlight">
-              <h3>{comparison.right.title}</h3>
+              <div className="know__compare-header">
+                <span className="know__compare-badge know__compare-badge--yes">Aktineu</span>
+                <h3>{comparison.right.title}</h3>
+              </div>
               <ul>
                 {comparison.right.points.map((point) => (
-                  <li key={point}>{point}</li>
+                  <li key={point}>
+                    <span className="know__check know__check--yes" aria-hidden="true">✓</span>
+                    {point}
+                  </li>
                 ))}
               </ul>
             </div>

@@ -30,9 +30,27 @@
   align-items: center;
 }
 
+.td-footer-3-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+}
+
 .td-footer-3-logo img {
   max-height: 48px;
   width: auto;
+  filter: brightness(0) invert(1);
+}
+
+.td-footer-3-logo-name {
+  font-family: var(--font-heading);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1;
 }
 
 .td-footer-3-top-content p {
@@ -67,7 +85,10 @@
 }
 
 .td-footer-3-widget-big-title span {
-  color: rgba(255, 255, 255, 0.3);
+  background: var(--accent-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
 
 .td-footer-3-columns {
